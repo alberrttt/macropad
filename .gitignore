@@ -1,3 +1,6 @@
 # I have my kicad project in the same directory for some reason
 macropad 
 qmk_firmware
+
+#gerbers - i have the zip file, gerbers is the folder with all my stuff unzipped
+gerbers
